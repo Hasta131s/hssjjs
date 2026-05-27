@@ -1,0 +1,6 @@
+{
+  "name": "Kayrypt",
+  "description": "Licensing, key protection and intrusion reporting platform for APKs and applications",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
